@@ -92,10 +92,12 @@ Built for my own work and my clients — now open to everyone. No sign‑up, no 
 <h2>📝 Latest from the blog</h2>
 
 <!-- BLOG-POST-LIST:START -->
-<li><a href="https://dawnofprogress.com/blog/"><b>Google AI Overviews: How They Work and How to Get Your Site Cited (2026 Guide)</b></a></li>
-<li><a href="https://dawnofprogress.com/blog/"><b>Content Audit: How to Find, Fix, Merge or Delete Old Content for SEO</b></a></li>
-<li><a href="https://dawnofprogress.com/blog/"><b>SEO Competitor Analysis: How to Find and Beat Your Search Competitors</b></a></li>
-<li><a href="https://dawnofprogress.com/blog/"><b>Anchor Text: What It Is and How to Use It for SEO</b></a></li>
+<li><a href="https://dawnofprogress.com/ai-overviews/"><b>Google AI Overviews: How They Work and How to Get Your Site Cited (2026 Guide)</b></a></li>
+<li><a href="https://dawnofprogress.com/content-audit/"><b>Content Audit: How to Find, Fix, Merge or Delete Old Content for SEO (Step by Step, 2026)</b></a></li>
+<li><a href="https://dawnofprogress.com/seo-competitor-analysis/"><b>SEO Competitor Analysis: How to Find and Beat Your Search Competitors (Free Template, 2026)</b></a></li>
+<li><a href="https://dawnofprogress.com/anchor-text/"><b>Anchor Text: What It Is and How to Use It for SEO (Types, Ratios and Examples, 2026)</b></a></li>
+<li><a href="https://dawnofprogress.com/core-web-vitals/"><b>Core Web Vitals: How to Measure and Improve LCP, INP and CLS (2026 Guide)</b></a></li>
+<li><a href="https://dawnofprogress.com/seo-reporting/"><b>SEO Reporting: How to Measure SEO Results and Build a Monthly Report (Free Template, 2026)</b></a></li>
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ **[Start here: the best AI &amp; SEO guides](https://dawnofprogress.com/start-here/)** · **[All posts](https://dawnofprogress.com/blog/)**
