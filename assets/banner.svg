@@ -29,9 +29,9 @@
     <circle cx="1010" cy="170" r="64" fill="#F59E0B" fill-opacity=".22"/>
     <circle cx="1010" cy="170" r="38" fill="#FBBF24"/>
   </g>
-  <rect x="890" y="170" width="240" height="110" fill="#0F2533"/>
+  <ellipse cx="1010" cy="300" rx="300" ry="130" fill="#10283A"/>
   <g stroke="#14B8A6" stroke-opacity=".55" stroke-width="2">
-    <line x1="900" y1="186" x2="1120" y2="186"/><line x1="925" y1="204" x2="1095" y2="204"/><line x1="955" y1="222" x2="1065" y2="222"/>
+    <path d="M870 196 Q1010 176 1150 196" fill="none"/><path d="M905 220 Q1010 204 1115 220" fill="none"/><path d="M945 244 Q1010 232 1075 244" fill="none"/>
   </g>
 
   <text x="70" y="88" class="m rise d1" font-size="15" letter-spacing="3" fill="#FBBF24">DAWN OF PROGRESS · RAHIM YAR KHAN, PK</text>
