@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
   <defs>
+    <clipPath id="clip"><rect width="1200" height="340" rx="18"/></clipPath>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0E1B2C"/><stop offset="1" stop-color="#132F3A"/>
     </linearGradient>
@@ -24,6 +25,7 @@
   <rect width="1200" height="340" rx="18" fill="url(#g2)"/>
 
   <!-- dawn motif -->
+  <g clip-path="url(#clip)">
   <g class="sun">
     <circle cx="1010" cy="170" r="92" fill="#F59E0B" fill-opacity=".14"/>
     <circle cx="1010" cy="170" r="64" fill="#F59E0B" fill-opacity=".22"/>
@@ -32,6 +34,7 @@
   <ellipse cx="1010" cy="300" rx="300" ry="130" fill="#10283A"/>
   <g stroke="#14B8A6" stroke-opacity=".55" stroke-width="2">
     <path d="M870 196 Q1010 176 1150 196" fill="none"/><path d="M905 220 Q1010 204 1115 220" fill="none"/><path d="M945 244 Q1010 232 1075 244" fill="none"/>
+  </g>
   </g>
 
   <text x="70" y="88" class="m rise d1" font-size="15" letter-spacing="3" fill="#FBBF24">DAWN OF PROGRESS · RAHIM YAR KHAN, PK</text>
