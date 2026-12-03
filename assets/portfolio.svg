@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200">
+  <style>.f{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+  <rect x="1" y="1" width="558" height="198" rx="14" fill="#0E1B2C" stroke="#1F3A4A" stroke-width="2"/>
+  <rect x="1" y="1" width="8" height="198" rx="4" fill="#14B8A6"/>
+  <text x="32" y="44" class="m" font-size="12" letter-spacing="2" fill="#14B8A6">WEB FUNDAMENTALS</text>
+  <text x="32" y="78" class="f" font-size="26" font-weight="700" fill="#F8FAFC">HTML Portfolio</text>
+  <text x="32" y="110" class="f" font-size="15" fill="#94A3B8">Multi-page portfolio site built from scratch with</text>
+  <text x="32" y="132" class="f" font-size="15" fill="#94A3B8">semantic HTML — projects, about and contact pages.</text>
+  <g class="m" font-size="12">
+    <rect x="32" y="152" width="60" height="26" rx="13" fill="#14B8A6" fill-opacity=".15"/><text x="42" y="169" fill="#14B8A6">HTML5</text>
+    <rect x="102" y="152" width="100" height="26" rx="13" fill="#FFFFFF" fill-opacity=".07"/><text x="112" y="169" fill="#CBD5E1">Multi-page</text>
+  </g>
+  <text x="528" y="44" class="f" font-size="20" text-anchor="end" fill="#475569">↗</text>
+</svg>
